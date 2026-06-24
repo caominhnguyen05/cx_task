@@ -1,0 +1,246 @@
+week_number,service_level,total_tickets,total_on_time_tickets,sla_on_time_rate
+00,Điện,18,18,1.0
+00,Viện phí,1,1,1.0
+00,Viễn thông tiện ích,3,3,1.0
+00,Thanh toán trung gian Viễn thông Tiện ích,18,18,1.0
+00,Nước,3,3,1.0
+00,Mua sim,14,14,1.0
+00,Gói combo nhà mạng,6,6,1.0
+00,Dịch vụ khác,4,4,1.0
+00,Dịch vụ công,7,7,1.0
+00,Chuyển tiền đến Ví MoMo,2,2,1.0
+00,Vận tải,4,3,0.75
+00,Truyền hình,4,3,0.75
+00,Mua mã thẻ di động,133,52,0.39
+00,Nạp tiền điện thoại,43,14,0.33
+00,Mua mã thẻ data,17,4,0.24
+00,Nạp data,20,4,0.2
+00,Xăng dầu,2,0,0.0
+01,Điện,89,89,1.0
+01,Vận tải,8,8,1.0
+01,Viện phí,5,5,1.0
+01,Viễn thông tiện ích,2,2,1.0
+01,Truyền hình,2,2,1.0
+01,Thanh toán điện thoại trả sau,2,2,1.0
+01,Thanh toán trung gian Viễn thông Tiện ích,12,12,1.0
+01,Nước,7,7,1.0
+01,Môi trường,1,1,1.0
+01,Internet,3,3,1.0
+01,Học phí,2,2,1.0
+01,Gói combo nhà mạng,17,17,1.0
+01,Dịch vụ khác,4,4,1.0
+01,Dịch vụ công,18,18,1.0
+01,Chuyển Nhận Tiền,1,1,1.0
+01,Mua sim,28,27,0.96
+01,Nạp data,40,26,0.65
+01,Nạp tiền điện thoại,51,16,0.31
+01,Mua mã thẻ data,22,5,0.23
+01,Mua mã thẻ di động,137,20,0.15
+01,Xăng dầu,3,0,0.0
+02,Điện,19,19,1.0
+02,Viện phí,3,3,1.0
+02,Thanh toán điện thoại trả sau,1,1,1.0
+02,Thanh toán trung gian Viễn thông Tiện ích,17,17,1.0
+02,Nước,84,84,1.0
+02,Internet,4,4,1.0
+02,Gói combo nhà mạng,25,25,1.0
+02,Dịch vụ khác,2,2,1.0
+02,Mua sim,26,25,0.96
+02,Dịch vụ công,10,9,0.9
+02,Vận tải,4,3,0.75
+02,Truyền hình,4,3,0.75
+02,Mua mã thẻ di động,121,71,0.59
+02,Nạp data,46,24,0.52
+02,Mua mã thẻ data,36,18,0.5
+02,Nạp tiền điện thoại,84,11,0.13
+03,Điện,1,1,1.0
+03,Vận tải,1,1,1.0
+03,Thanh toán điện thoại trả sau,1,1,1.0
+03,Thanh toán trung gian Viễn thông Tiện ích,25,25,1.0
+03,Nước,15,15,1.0
+03,Môi trường,1,1,1.0
+03,Mua sim,25,25,1.0
+03,Dịch vụ công,4,4,1.0
+03,Chuyển Nhận Tiền,4,4,1.0
+03,Gói combo nhà mạng,25,24,0.96
+03,Truyền hình,4,3,0.75
+03,Mua mã thẻ di động,87,47,0.54
+03,Nạp data,35,16,0.46
+03,Mua mã thẻ data,26,11,0.42
+03,Internet,6,2,0.33
+03,Nạp tiền điện thoại,71,15,0.21
+03,Xăng dầu,1,0,0.0
+04,Điện,3,3,1.0
+04,Vận tải,8,8,1.0
+04,Viện phí,2,2,1.0
+04,Viễn thông tiện ích,4,4,1.0
+04,Truyền hình,1,1,1.0
+04,Thanh toán điện thoại trả sau,1,1,1.0
+04,Thanh toán trung gian Viễn thông Tiện ích,22,22,1.0
+04,Nước,5,5,1.0
+04,Học phí,2,2,1.0
+04,Dịch vụ công,9,9,1.0
+04,Chuyển Nhận Tiền,1,1,1.0
+04,Gói combo nhà mạng,25,24,0.96
+04,Mua sim,21,20,0.95
+04,Mua mã thẻ di động,98,64,0.65
+04,Nạp data,33,19,0.58
+04,Internet,4,2,0.5
+04,Mua mã thẻ data,24,10,0.42
+04,Nạp tiền điện thoại,81,17,0.21
+05,Vận tải,4,4,1.0
+05,Viễn thông tiện ích,6,6,1.0
+05,Tính Năng,2,2,1.0
+05,Truyền hình,1,1,1.0
+05,Thanh toán điện thoại trả sau,2,2,1.0
+05,Thanh toán trung gian Viễn thông Tiện ích,24,24,1.0
+05,Nước,2,2,1.0
+05,Mua sim,15,15,1.0
+05,Internet,4,4,1.0
+05,Học phí,1,1,1.0
+05,Gói combo nhà mạng,18,18,1.0
+05,Dịch vụ khác,1,1,1.0
+05,Dịch vụ công,8,8,1.0
+05,Điện,12,11,0.92
+05,Nạp data,35,24,0.69
+05,Nạp tiền điện thoại,56,16,0.29
+05,Mua mã thẻ di động,189,53,0.28
+05,Mua mã thẻ data,16,3,0.19
+06,Vận tải,5,5,1.0
+06,Viễn thông tiện ích,2,2,1.0
+06,Truyền hình,3,3,1.0
+06,Thanh toán điện thoại trả sau,4,4,1.0
+06,Thanh toán trung gian Viễn thông Tiện ích,23,23,1.0
+06,Nước,7,7,1.0
+06,Mua sim,25,25,1.0
+06,Internet,3,3,1.0
+06,Học phí,1,1,1.0
+06,Gói combo nhà mạng,19,19,1.0
+06,Dịch vụ công,2,2,1.0
+06,Chuyển Nhận Tiền,1,1,1.0
+06,Điện,6,5,0.83
+06,Nạp data,52,24,0.46
+06,Nạp tiền điện thoại,79,34,0.43
+06,Mua mã thẻ di động,95,37,0.39
+06,Mua mã thẻ data,15,3,0.2
+06,Xăng dầu,1,0,0.0
+07,Điện,3,3,1.0
+07,Vận tải,2,2,1.0
+07,Viện phí,1,1,1.0
+07,Viễn thông tiện ích,2,2,1.0
+07,Thanh toán trung gian Viễn thông Tiện ích,11,11,1.0
+07,Nước,2,2,1.0
+07,Mua sim,7,7,1.0
+07,Internet,1,1,1.0
+07,Gói combo nhà mạng,16,16,1.0
+07,Dịch vụ công,2,2,1.0
+07,Chuyển Nhận Tiền,1,1,1.0
+07,Mua mã thẻ di động,74,34,0.46
+07,Nạp data,72,29,0.4
+07,Mua mã thẻ data,7,1,0.14
+07,Nạp tiền điện thoại,47,6,0.13
+08,Điện,3,3,1.0
+08,Xăng dầu,1,1,1.0
+08,Vận tải,2,2,1.0
+08,Viện phí,2,2,1.0
+08,Viễn thông tiện ích,3,3,1.0
+08,Truyền hình,2,2,1.0
+08,Thanh toán điện thoại trả sau,5,5,1.0
+08,Thanh toán trung gian Viễn thông Tiện ích,36,36,1.0
+08,Nước,5,5,1.0
+08,Học phí,1,1,1.0
+08,Gói combo nhà mạng,14,14,1.0
+08,Dịch vụ công,1,1,1.0
+08,Chuyển Nhận Tiền,1,1,1.0
+08,Mua sim,34,33,0.97
+08,Nạp data,53,25,0.47
+08,Mua mã thẻ di động,101,36,0.36
+08,Mua mã thẻ data,4,1,0.25
+08,Nạp tiền điện thoại,110,19,0.17
+08,Internet,12,2,0.17
+09,Vận tải,12,12,1.0
+09,Viễn thông tiện ích,1,1,1.0
+09,Truyền hình,2,2,1.0
+09,Thanh toán trung gian Viễn thông Tiện ích,20,20,1.0
+09,Nước,6,6,1.0
+09,Internet,5,5,1.0
+09,Gói combo nhà mạng,20,20,1.0
+09,Dịch vụ khác,1,1,1.0
+09,Dịch vụ công,4,4,1.0
+09,Mua sim,36,33,0.92
+09,Mua mã thẻ data,14,9,0.64
+09,Nạp data,55,34,0.62
+09,Mua mã thẻ di động,140,62,0.44
+09,Điện,30,12,0.4
+09,Nạp tiền điện thoại,66,6,0.09
+09,Thanh toán điện thoại trả sau,2,0,0.0
+10,Vận tải,4,4,1.0
+10,Viện phí,2,2,1.0
+10,Viễn thông tiện ích,3,3,1.0
+10,Truyền hình,2,2,1.0
+10,Thanh toán trung gian Viễn thông Tiện ích,36,36,1.0
+10,Nước,11,11,1.0
+10,Internet,4,4,1.0
+10,Học phí,2,2,1.0
+10,Gói combo nhà mạng,23,23,1.0
+10,Dịch vụ khác,2,2,1.0
+10,Dịch vụ công,8,8,1.0
+10,Chuyển Nhận Tiền,1,1,1.0
+10,Mua sim,33,32,0.97
+10,Điện,15,14,0.93
+10,Nạp data,60,35,0.58
+10,Mua mã thẻ di động,133,24,0.18
+10,Xăng dầu,8,1,0.13
+10,Nạp tiền điện thoại,81,6,0.07
+10,Mua mã thẻ data,35,0,0.0
+11,Điện,2,2,1.0
+11,Vận tải,15,15,1.0
+11,Viện phí,3,3,1.0
+11,Viễn thông tiện ích,3,3,1.0
+11,Truyền hình trực tuyến,3,3,1.0
+11,Truyền hình,1,1,1.0
+11,Thanh toán điện thoại trả sau,5,5,1.0
+11,Thanh toán trung gian Viễn thông Tiện ích,56,56,1.0
+11,Internet,4,4,1.0
+11,Gói combo nhà mạng,19,19,1.0
+11,Dịch vụ công,17,17,1.0
+11,Mua sim,56,54,0.96
+11,Mua mã thẻ di động,155,65,0.42
+11,Nạp data,66,26,0.39
+11,Xăng dầu,3,1,0.33
+11,Nạp tiền điện thoại,58,2,0.03
+11,Mua mã thẻ data,99,0,0.0
+12,Điện,4,4,1.0
+12,Xăng dầu,1,1,1.0
+12,Vận tải,4,4,1.0
+12,Viễn thông tiện ích,4,4,1.0
+12,Truyền hình trực tuyến,1,1,1.0
+12,Truyền hình,1,1,1.0
+12,Thanh toán điện thoại trả sau,3,3,1.0
+12,Thanh toán trung gian Viễn thông Tiện ích,33,33,1.0
+12,Nước,1,1,1.0
+12,Dịch vụ công,5,5,1.0
+12,Chuyển Nhận Tiền,1,1,1.0
+12,Chung cư,1,1,1.0
+12,Mua sim,29,28,0.97
+12,Gói combo nhà mạng,16,15,0.94
+12,Internet,4,3,0.75
+12,Mua mã thẻ di động,115,23,0.2
+12,Nạp data,47,9,0.19
+12,Mua mã thẻ data,27,5,0.19
+12,Nạp tiền điện thoại,44,3,0.07
+12,Dịch vụ khác,1,0,0.0
+13,Vận tải,1,1,1.0
+13,Viện phí,1,1,1.0
+13,Truyền hình trực tuyến,5,5,1.0
+13,Thanh toán trung gian Viễn thông Tiện ích,5,5,1.0
+13,Gói combo nhà mạng,11,11,1.0
+13,Dịch vụ công,6,6,1.0
+13,Mua sim,13,9,0.69
+13,Điện,3,2,0.67
+13,Internet,2,1,0.5
+13,Nạp data,19,5,0.26
+13,Nạp tiền điện thoại,16,1,0.06
+13,Mua mã thẻ di động,25,1,0.04
+13,Xăng dầu,1,0,0.0
+13,Mua mã thẻ data,3,0,0.0

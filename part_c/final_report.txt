@@ -1,0 +1,61 @@
+Customer Issues:
+
+Category 1: App Performance and Usability
+- Customers report lag issues with the app.
+- Customers want faster app performance.
+- Customers desire a new interface for the app.
+- Customers want to improve the app's loading speed and reduce lag.
+- Customers complain about the app frequently lagging and freezing.
+- Customers want to improve the login experience to prevent lag and disconnections.
+- Customers want to simplify the app's interface for easier navigation.
+- Customers want to customize their app interface.
+- Customers want to implement a dark mode for the app interface.
+
+Category 2: Loan and Payment Issues
+- Customers want easier loan approval processes.
+- Customers express frustration over being denied loans after repayment.
+- Customers complain about high interest rates on quick loans.
+- Customers want more options for loan amounts and terms.
+- Customers want to be able to borrow again after repaying a loan.
+- Customers want to improve the payment process with bank cards to require OTP for certain transactions.
+- Customers want to see more discounts and promotions for various services.
+- Customers want to see more options for redeeming points for rewards.
+- Customers want to reduce high interest rates compared to other lending options.
+- Customers want to expand the program and limits for loans.
+
+Category 3: Features and Functionalities
+- Customers want notifications when their fund balance is low.
+- Customers request a feature to spin the piggy bank multiple times at once to save time.
+- Customers want the ability to withdraw funds from the credit wallet to the main wallet.
+- Customers want the ability to withdraw funds from the piggy bank even if there is still money left.
+- Customers want the ability to automatically fund their piggy bank on a daily or monthly basis.
+- Customers want to see their fund balance after each transaction.
+- Customers want to change their registered phone number.
+- Customers want to be able to delete transaction history.
+- Customers want to see their transaction history in a more organized manner.
+- Customers want to be able to share their transaction receipts easily.
+- Customers want to allow the "pay later" wallet to be used for spending and transferring to bank accounts.
+- Customers want to allow tokens to be used as discounts during payments.
+- Customers want to allow for cancellation of placed orders in the transaction history.
+- Customers want to add features for organizing funds within the app.
+
+Category 4: Customer Service and Communication
+- Customers express dissatisfaction with aggressive debt collection practices.
+- Customers report being disturbed by reminder calls for loan repayments.
+- Customers want clearer error messages when transactions fail (e.g., when transferring money).
+- Customers want more transparency in the loan approval process.
+- Customers want to improve automatic payment processes for third-party services.
+- Customers want to provide an estimated refund amount when sharing links for cashback.
+- Customers want to reduce the frequency of reminder calls for loan repayments.
+
+Category 5: Rewards and Promotions
+- Customers suggest reducing the points required to exchange for vouchers and making tasks easier to earn points.
+- Customers want more rewards and vouchers for dining and utility bills.
+- Customers want to increase the amount of rewards and offers for customers.
+- Customers want to add more interesting games and reduce the number of tokens required for rewards.
+- Customers want to add more mini-games and opportunities to earn tokens.
+- Customers want to create more tasks for earning tokens.
+- Customers want to expand the range of gift cards and services available.
+- Customers want to see more vouchers for various services.
+- Customers want to improve the loan application process for students without .edu email addresses.
+- Customers want to add more engaging and educational games for children.
